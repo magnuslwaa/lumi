@@ -60,6 +60,8 @@ spec:
         - application: oppfolgingsplan-frontend
         - application: arbeidssokerregistrering-for-veileder
           namespace: paw
+        - application: gosys-frontend-pages
+          namespace: isa
     outbound:
       external:
         - host: console.nav.cloud.nais.io
