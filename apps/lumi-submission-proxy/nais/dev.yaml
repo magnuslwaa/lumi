@@ -47,6 +47,8 @@ spec:
           namespace: oppgavehandtering
         - application: arbeidssokerregistrering-for-veileder
           namespace: paw
+        - application: gosys-frontend-pages-q2
+          namespace: isa
     outbound:
       rules:
         - application: lumi-api
